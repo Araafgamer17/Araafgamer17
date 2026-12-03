@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,30,50&height=220&section=header&text=Araafgamer17&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" width="100%" />
+</p>
 
 <!--
 **Araafgamer17/Araafgamer17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
